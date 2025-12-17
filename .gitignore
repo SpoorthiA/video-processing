@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Data and Media (Ignore large files)
+video-retrieval-poc/data/clips/
+video-retrieval-poc/data/inbox/
+video-retrieval-poc/data/thumbnails/
+video-retrieval-poc/data/videos/
+# Keep transcripts as they are JSON/text
+!video-retrieval-poc/data/transcripts/
+
+# Database
+*.db
+*.sqlite
+video-retrieval-poc/qdrant_data/
+video-retrieval-poc/db/
+
+# Tools (External binaries)
+tools/

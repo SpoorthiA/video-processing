@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Retrieval System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Left Panel -->
+        <div class="left-panel">
+            <div class="upload-section" id="dropZone">
+                <div class="upload-content">
+                    <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                    <h3>Upload Video</h3>
+                    <p>Drag & drop video here or click to browse</p>
+                    <input type="file" id="fileInput" accept="video/*" hidden>
+                    <div id="uploadStatus" class="status-text"></div>
+                </div>
+            </div>
+            
+            <div class="log-section">
+                <div class="log-header">
+                    <h3><i class="fas fa-terminal"></i> System Logs</h3>
+                    <button id="toggleLogs" class="icon-btn"><i class="fas fa-chevron-down"></i></button>
+                </div>
+                <div id="logContainer" class="log-container">
+                    <div class="log-entry"><span class="timestamp">System:</span> Ready.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+            <div class="chat-header">
+                <h1><i class="fas fa-robot"></i> Video Retrieval Assistant</h1>
+                <button id="themeToggle" class="icon-btn" title="Toggle Theme" style="font-size: 1.2rem;">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <div id="chatHistory" class="chat-history">
+                <div class="message system-message">
+                    <div class="message-content">
+                        Hello! I can help you find specific moments in your videos. Try searching for something like "scene where they talk about the plan".
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="searchInput" placeholder="Describe the scene you're looking for..." autocomplete="off">
+                <button id="searchBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

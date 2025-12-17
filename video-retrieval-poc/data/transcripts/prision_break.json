@@ -1,0 +1,1738 @@
+{
+  "language": "en",
+  "language_probability": 0.983073890209198,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": " Every prisoner wants the same thing, to get out of prison.",
+      "type": "audio"
+    },
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "[Visual]: a man in a blue shirt looking at the camera",
+      "type": "visual"
+    },
+    {
+      "start": 4.2,
+      "end": 8.64,
+      "text": " And they think that the way out is through a wall or over a fence.",
+      "type": "audio"
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "[Visual]: a man standing in a room with a green glove",
+      "type": "visual"
+    },
+    {
+      "start": 8.64,
+      "end": 11.08,
+      "text": " But the guards got that cover.",
+      "type": "audio"
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "[Visual]: a man is sitting on the ground next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 11.08,
+      "end": 14.48,
+      "text": " The way out of prison is through the people.",
+      "type": "audio"
+    },
+    {
+      "start": 14.48,
+      "end": 19.64,
+      "text": " Prison was just another building full of systems and routines.",
+      "type": "audio"
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "[Visual]: a man standing next to a woman on a bench",
+      "type": "visual"
+    },
+    {
+      "start": 19.64,
+      "end": 22.92,
+      "text": " Keep the routine and the guards won't get suspicious.",
+      "type": "audio"
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "[Visual]: a man in a blue shirt is working on a machine",
+      "type": "visual"
+    },
+    {
+      "start": 22.92,
+      "end": 26.16,
+      "text": " If you're nice enough, if you're useful,",
+      "type": "audio"
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": "[Visual]: a man standing in a warehouse with a box",
+      "type": "visual"
+    },
+    {
+      "start": 26.16,
+      "end": 29.52,
+      "text": " they forget you're in there for a reason.",
+      "type": "audio"
+    },
+    {
+      "start": 29.52,
+      "end": 33.56,
+      "text": " And when they stop watching you, you can start watching them.",
+      "type": "audio"
+    },
+    {
+      "start": 30.0,
+      "end": 35.0,
+      "text": "[Visual]: a man is working on a piece of metal",
+      "type": "visual"
+    },
+    {
+      "start": 33.56,
+      "end": 34.72,
+      "text": " You smell that?",
+      "type": "audio"
+    },
+    {
+      "start": 34.72,
+      "end": 36.4,
+      "text": " It smells like you're leaking.",
+      "type": "audio"
+    },
+    {
+      "start": 35.0,
+      "end": 40.0,
+      "text": "[Visual]: a man is standing in a room with a man standing on the floor",
+      "type": "visual"
+    },
+    {
+      "start": 36.4,
+      "end": 37.72,
+      "text": " How about checking it out for me?",
+      "type": "audio"
+    },
+    {
+      "start": 37.72,
+      "end": 38.519999999999996,
+      "text": " Yes, sir.",
+      "type": "audio"
+    },
+    {
+      "start": 38.519999999999996,
+      "end": 39.44,
+      "text": " I'll tell you you say anything.",
+      "type": "audio"
+    },
+    {
+      "start": 40.0,
+      "end": 45.0,
+      "text": "[Visual]: a man in a suit and tie is standing in a dark room",
+      "type": "visual"
+    },
+    {
+      "start": 43.24,
+      "end": 45.96,
+      "text": " Yeah.",
+      "type": "audio"
+    },
+    {
+      "start": 45.0,
+      "end": 50.0,
+      "text": "[Visual]: a man in a green shirt is standing next to a black dog",
+      "type": "visual"
+    },
+    {
+      "start": 45.96,
+      "end": 48.08,
+      "text": " Doesn't look too bad just yet.",
+      "type": "audio"
+    },
+    {
+      "start": 48.08,
+      "end": 48.480000000000004,
+      "text": " I don't know.",
+      "type": "audio"
+    },
+    {
+      "start": 48.480000000000004,
+      "end": 50.08,
+      "text": " It'll probably get you back to where you're going.",
+      "type": "audio"
+    },
+    {
+      "start": 50.0,
+      "end": 55.0,
+      "text": "[Visual]: a man is standing in front of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 50.08,
+      "end": 50.760000000000005,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 50.760000000000005,
+      "end": 52.96,
+      "text": " Well, come on out there.",
+      "type": "audio"
+    },
+    {
+      "start": 52.96,
+      "end": 55.0,
+      "text": " Yeah, you better tell your maintenance guy.",
+      "type": "audio"
+    },
+    {
+      "start": 55.0,
+      "end": 57.28,
+      "text": " You might need a new gasket.",
+      "type": "audio"
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "text": "[Visual]: two men walking down a hallway in a building",
+      "type": "visual"
+    },
+    {
+      "start": 57.28,
+      "end": 58.08,
+      "text": " I appreciate it, man.",
+      "type": "audio"
+    },
+    {
+      "start": 58.08,
+      "end": 58.6,
+      "text": " Yes, sir.",
+      "type": "audio"
+    },
+    {
+      "start": 58.6,
+      "end": 59.44,
+      "text": " Have a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 59.44,
+      "end": 60.44,
+      "text": " Thank you.",
+      "type": "audio"
+    },
+    {
+      "start": 60.0,
+      "end": 65.0,
+      "text": "[Visual]: a man walking down a hallway with a green bag",
+      "type": "visual"
+    },
+    {
+      "start": 65.0,
+      "end": 70.0,
+      "text": "[Visual]: a man in glasses standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 70.0,
+      "end": 75.0,
+      "text": "[Visual]: a man in glasses standing in a room",
+      "type": "visual"
+    },
+    {
+      "start": 75.0,
+      "end": 80.0,
+      "text": "[Visual]: a cat is walking on the floor in a room",
+      "type": "visual"
+    },
+    {
+      "start": 80.0,
+      "end": 85.0,
+      "text": "[Visual]: a man in glasses standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 85.0,
+      "end": 90.0,
+      "text": "[Visual]: a man wearing glasses and a blue shirt",
+      "type": "visual"
+    },
+    {
+      "start": 90.0,
+      "end": 95.0,
+      "text": "[Visual]: a man in a blue shirt is standing in a room",
+      "type": "visual"
+    },
+    {
+      "start": 95.0,
+      "end": 100.0,
+      "text": "[Visual]: a person walking on a sidewalk with a shoe",
+      "type": "visual"
+    },
+    {
+      "start": 100.0,
+      "end": 105.0,
+      "text": "[Visual]: a man is cutting a piece of a piece of paper",
+      "type": "visual"
+    },
+    {
+      "start": 105.0,
+      "end": 110.0,
+      "text": "[Visual]: a man with a blue shirt and a blue jacket",
+      "type": "visual"
+    },
+    {
+      "start": 110.0,
+      "end": 115.0,
+      "text": "[Visual]: a person is putting something on a bag",
+      "type": "visual"
+    },
+    {
+      "start": 115.0,
+      "end": 120.0,
+      "text": "[Visual]: a person is putting something on a bottle",
+      "type": "visual"
+    },
+    {
+      "start": 120.0,
+      "end": 125.0,
+      "text": "[Visual]: a man in a blue shirt is looking at a computer",
+      "type": "visual"
+    },
+    {
+      "start": 125.0,
+      "end": 130.0,
+      "text": "[Visual]: a man is using a drill to fix a piece of metal",
+      "type": "visual"
+    },
+    {
+      "start": 130.0,
+      "end": 135.0,
+      "text": "[Visual]: a man holding a cigarette in his hand",
+      "type": "visual"
+    },
+    {
+      "start": 135.0,
+      "end": 140.0,
+      "text": "[Visual]: a man is walking in the dirt near a fence",
+      "type": "visual"
+    },
+    {
+      "start": 140.0,
+      "end": 145.0,
+      "text": "[Visual]: a close up of a white wall with a black and white stripe",
+      "type": "visual"
+    },
+    {
+      "start": 145.0,
+      "end": 150.0,
+      "text": "[Visual]: a man in a factory with a machine",
+      "type": "visual"
+    },
+    {
+      "start": 149.44,
+      "end": 156.44,
+      "text": " Yeah, you're nice.",
+      "type": "audio"
+    },
+    {
+      "start": 150.0,
+      "end": 155.0,
+      "text": "[Visual]: a man is standing in a room with a guitar",
+      "type": "visual"
+    },
+    {
+      "start": 155.0,
+      "end": 160.0,
+      "text": "[Visual]: a man in a blue suit is walking down a hallway",
+      "type": "visual"
+    },
+    {
+      "start": 156.44,
+      "end": 160.44,
+      "text": " Two boxes.",
+      "type": "audio"
+    },
+    {
+      "start": 160.0,
+      "end": 165.0,
+      "text": "[Visual]: a man in a blue shirt standing in front of a window",
+      "type": "visual"
+    },
+    {
+      "start": 160.44,
+      "end": 161.44,
+      "text": " Yep.",
+      "type": "audio"
+    },
+    {
+      "start": 161.44,
+      "end": 162.44,
+      "text": " Two benches.",
+      "type": "audio"
+    },
+    {
+      "start": 162.44,
+      "end": 163.44,
+      "text": " Yes.",
+      "type": "audio"
+    },
+    {
+      "start": 163.44,
+      "end": 164.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 164.44,
+      "end": 165.44,
+      "text": " Shutter down.",
+      "type": "audio"
+    },
+    {
+      "start": 165.0,
+      "end": 170.0,
+      "text": "[Visual]: a man sitting on a bench in front of a building",
+      "type": "visual"
+    },
+    {
+      "start": 165.44,
+      "end": 166.44,
+      "text": " He's all yours, Mr. Thomas.",
+      "type": "audio"
+    },
+    {
+      "start": 166.44,
+      "end": 167.44,
+      "text": " Thank you, buddy.",
+      "type": "audio"
+    },
+    {
+      "start": 167.44,
+      "end": 171.44,
+      "text": " It smells like you fixed it.",
+      "type": "audio"
+    },
+    {
+      "start": 170.0,
+      "end": 175.0,
+      "text": "[Visual]: a man is fixing a truck door",
+      "type": "visual"
+    },
+    {
+      "start": 171.44,
+      "end": 172.44,
+      "text": " Good catch.",
+      "type": "audio"
+    },
+    {
+      "start": 172.44,
+      "end": 173.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 173.44,
+      "end": 174.44,
+      "text": " Drive safe.",
+      "type": "audio"
+    },
+    {
+      "start": 174.44,
+      "end": 175.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 175.0,
+      "end": 180.0,
+      "text": "[Visual]: a man in a white shirt is walking through a building",
+      "type": "visual"
+    },
+    {
+      "start": 175.44,
+      "end": 176.44,
+      "text": " Yeah.",
+      "type": "audio"
+    },
+    {
+      "start": 176.44,
+      "end": 177.44,
+      "text": " Good catch.",
+      "type": "audio"
+    },
+    {
+      "start": 177.44,
+      "end": 178.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 178.44,
+      "end": 179.44,
+      "text": " Drive safe.",
+      "type": "audio"
+    },
+    {
+      "start": 179.44,
+      "end": 180.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 180.0,
+      "end": 185.0,
+      "text": "[Visual]: a man standing in a room with a wall",
+      "type": "visual"
+    },
+    {
+      "start": 180.44,
+      "end": 186.44,
+      "text": " Have a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 185.0,
+      "end": 190.0,
+      "text": "[Visual]: a man is standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 190.0,
+      "end": 195.0,
+      "text": "[Visual]: a man is standing in a room with a mirror",
+      "type": "visual"
+    },
+    {
+      "start": 195.0,
+      "end": 200.0,
+      "text": "[Visual]: a man is standing in a room with a mirror",
+      "type": "visual"
+    },
+    {
+      "start": 200.0,
+      "end": 205.0,
+      "text": "[Visual]: a black cat is laying on the floor",
+      "type": "visual"
+    },
+    {
+      "start": 205.0,
+      "end": 210.0,
+      "text": "[Visual]: a man in a suit is sitting under a table",
+      "type": "visual"
+    },
+    {
+      "start": 210.0,
+      "end": 215.0,
+      "text": "[Visual]: a truck with a large trailer behind it",
+      "type": "visual"
+    },
+    {
+      "start": 215.0,
+      "end": 220.0,
+      "text": "[Visual]: a man is standing in a room with a machine",
+      "type": "visual"
+    },
+    {
+      "start": 220.0,
+      "end": 225.0,
+      "text": "[Visual]: a truck is parked in front of a fence",
+      "type": "visual"
+    },
+    {
+      "start": 225.0,
+      "end": 230.0,
+      "text": "[Visual]: a man is standing in front of a television",
+      "type": "visual"
+    },
+    {
+      "start": 230.0,
+      "end": 235.0,
+      "text": "[Visual]: a man is standing in the back of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 235.0,
+      "end": 240.0,
+      "text": "[Visual]: a man is looking at a television screen",
+      "type": "visual"
+    },
+    {
+      "start": 237.44,
+      "end": 239.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 239.44,
+      "end": 240.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 240.0,
+      "end": 245.0,
+      "text": "[Visual]: a man is standing in front of a tv",
+      "type": "visual"
+    },
+    {
+      "start": 240.44,
+      "end": 241.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 245.0,
+      "end": 250.0,
+      "text": "[Visual]: a man is standing in front of a television",
+      "type": "visual"
+    },
+    {
+      "start": 250.0,
+      "end": 255.0,
+      "text": "[Visual]: a man is looking at a television screen",
+      "type": "visual"
+    },
+    {
+      "start": 255.0,
+      "end": 260.0,
+      "text": "[Visual]: a man walking down a street next to a fence",
+      "type": "visual"
+    },
+    {
+      "start": 260.0,
+      "end": 265.0,
+      "text": "[Visual]: a man is standing in front of a fence",
+      "type": "visual"
+    },
+    {
+      "start": 265.0,
+      "end": 270.0,
+      "text": "[Visual]: a man is driving a car with a dog",
+      "type": "visual"
+    },
+    {
+      "start": 266.44,
+      "end": 276.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 270.0,
+      "end": 275.0,
+      "text": "[Visual]: a man driving a car with a dog in the back",
+      "type": "visual"
+    },
+    {
+      "start": 275.0,
+      "end": 280.0,
+      "text": "[Visual]: a truck driving down a road next to a forest",
+      "type": "visual"
+    },
+    {
+      "start": 276.44,
+      "end": 285.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 280.0,
+      "end": 285.0,
+      "text": "[Visual]: a white truck driving down a street next to a tree",
+      "type": "visual"
+    },
+    {
+      "start": 285.0,
+      "end": 290.0,
+      "text": "[Visual]: a car driving down a road with a view of the road",
+      "type": "visual"
+    },
+    {
+      "start": 285.44,
+      "end": 295.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 290.0,
+      "end": 295.0,
+      "text": "[Visual]: a car driving down a road with a person in the back seat",
+      "type": "visual"
+    },
+    {
+      "start": 295.0,
+      "end": 300.0,
+      "text": "[Visual]: a car is driving down a road with its wheels",
+      "type": "visual"
+    },
+    {
+      "start": 295.44,
+      "end": 302.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 300.0,
+      "end": 305.0,
+      "text": "[Visual]: a car is driving down a dirt road",
+      "type": "visual"
+    },
+    {
+      "start": 302.44,
+      "end": 305.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 305.0,
+      "end": 310.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 305.44,
+      "end": 315.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 310.0,
+      "end": 315.0,
+      "text": "[Visual]: a man walking next to a large truck",
+      "type": "visual"
+    },
+    {
+      "start": 315.0,
+      "end": 320.0,
+      "text": "[Visual]: a truck with a dog in the back",
+      "type": "visual"
+    },
+    {
+      "start": 320.0,
+      "end": 325.0,
+      "text": "[Visual]: a man standing next to a truck with a dog",
+      "type": "visual"
+    },
+    {
+      "start": 325.0,
+      "end": 330.0,
+      "text": "[Visual]: a man is walking next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 330.0,
+      "end": 335.0,
+      "text": "[Visual]: a black bear is walking in the dirt",
+      "type": "visual"
+    },
+    {
+      "start": 335.0,
+      "end": 340.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 335.44,
+      "end": 345.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 340.0,
+      "end": 345.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 345.0,
+      "end": 350.0,
+      "text": "[Visual]: a truck is parked on the side of a road",
+      "type": "visual"
+    },
+    {
+      "start": 345.44,
+      "end": 354.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 350.0,
+      "end": 355.0,
+      "text": "[Visual]: a truck is parked in the middle of a field",
+      "type": "visual"
+    },
+    {
+      "start": 354.44,
+      "end": 363.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 355.0,
+      "end": 360.0,
+      "text": "[Visual]: a truck is parked in the middle of a field",
+      "type": "visual"
+    },
+    {
+      "start": 360.0,
+      "end": 365.0,
+      "text": "[Visual]: a man is standing in front of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 363.44,
+      "end": 373.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 365.0,
+      "end": 370.0,
+      "text": "[Visual]: a man is standing next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 370.0,
+      "end": 375.0,
+      "text": "[Visual]: a white truck with red and white stripes",
+      "type": "visual"
+    },
+    {
+      "start": 373.44,
+      "end": 392.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 375.0,
+      "end": 380.0,
+      "text": "[Visual]: a forest with trees and bushes in the fore",
+      "type": "visual"
+    },
+    {
+      "start": 380.0,
+      "end": 385.0,
+      "text": "[Visual]: a person in the woods with a gun",
+      "type": "visual"
+    },
+    {
+      "start": 385.0,
+      "end": 390.0,
+      "text": "[Visual]: a man is kneeling down in the woods",
+      "type": "visual"
+    },
+    {
+      "start": 390.0,
+      "end": 395.0,
+      "text": "[Visual]: watch now watch now",
+      "type": "visual"
+    },
+    {
+      "start": 392.44,
+      "end": 402.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 395.0,
+      "end": 400.0,
+      "text": "[Visual]: a cartoon character in a room with a red curtain",
+      "type": "visual"
+    },
+    {
+      "start": 400.0,
+      "end": 405.0,
+      "text": "[Visual]: a cartoon character in a room with a red curtain",
+      "type": "visual"
+    },
+    {
+      "start": 405.0,
+      "end": 410.0,
+      "text": "[Visual]: a cartoon character in a room with a sign that says,'i like you '",
+      "type": "visual"
+    },
+    {
+      "start": 410.0,
+      "end": 415.0,
+      "text": "[Visual]: a cartoon character in a room with a sign that says,'i like to be '",
+      "type": "visual"
+    }
+  ],
+  "audio_segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": " Every prisoner wants the same thing, to get out of prison.",
+      "type": "audio"
+    },
+    {
+      "start": 4.2,
+      "end": 8.64,
+      "text": " And they think that the way out is through a wall or over a fence.",
+      "type": "audio"
+    },
+    {
+      "start": 8.64,
+      "end": 11.08,
+      "text": " But the guards got that cover.",
+      "type": "audio"
+    },
+    {
+      "start": 11.08,
+      "end": 14.48,
+      "text": " The way out of prison is through the people.",
+      "type": "audio"
+    },
+    {
+      "start": 14.48,
+      "end": 19.64,
+      "text": " Prison was just another building full of systems and routines.",
+      "type": "audio"
+    },
+    {
+      "start": 19.64,
+      "end": 22.92,
+      "text": " Keep the routine and the guards won't get suspicious.",
+      "type": "audio"
+    },
+    {
+      "start": 22.92,
+      "end": 26.16,
+      "text": " If you're nice enough, if you're useful,",
+      "type": "audio"
+    },
+    {
+      "start": 26.16,
+      "end": 29.52,
+      "text": " they forget you're in there for a reason.",
+      "type": "audio"
+    },
+    {
+      "start": 29.52,
+      "end": 33.56,
+      "text": " And when they stop watching you, you can start watching them.",
+      "type": "audio"
+    },
+    {
+      "start": 33.56,
+      "end": 34.72,
+      "text": " You smell that?",
+      "type": "audio"
+    },
+    {
+      "start": 34.72,
+      "end": 36.4,
+      "text": " It smells like you're leaking.",
+      "type": "audio"
+    },
+    {
+      "start": 36.4,
+      "end": 37.72,
+      "text": " How about checking it out for me?",
+      "type": "audio"
+    },
+    {
+      "start": 37.72,
+      "end": 38.519999999999996,
+      "text": " Yes, sir.",
+      "type": "audio"
+    },
+    {
+      "start": 38.519999999999996,
+      "end": 39.44,
+      "text": " I'll tell you you say anything.",
+      "type": "audio"
+    },
+    {
+      "start": 43.24,
+      "end": 45.96,
+      "text": " Yeah.",
+      "type": "audio"
+    },
+    {
+      "start": 45.96,
+      "end": 48.08,
+      "text": " Doesn't look too bad just yet.",
+      "type": "audio"
+    },
+    {
+      "start": 48.08,
+      "end": 48.480000000000004,
+      "text": " I don't know.",
+      "type": "audio"
+    },
+    {
+      "start": 48.480000000000004,
+      "end": 50.08,
+      "text": " It'll probably get you back to where you're going.",
+      "type": "audio"
+    },
+    {
+      "start": 50.08,
+      "end": 50.760000000000005,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 50.760000000000005,
+      "end": 52.96,
+      "text": " Well, come on out there.",
+      "type": "audio"
+    },
+    {
+      "start": 52.96,
+      "end": 55.0,
+      "text": " Yeah, you better tell your maintenance guy.",
+      "type": "audio"
+    },
+    {
+      "start": 55.0,
+      "end": 57.28,
+      "text": " You might need a new gasket.",
+      "type": "audio"
+    },
+    {
+      "start": 57.28,
+      "end": 58.08,
+      "text": " I appreciate it, man.",
+      "type": "audio"
+    },
+    {
+      "start": 58.08,
+      "end": 58.6,
+      "text": " Yes, sir.",
+      "type": "audio"
+    },
+    {
+      "start": 58.6,
+      "end": 59.44,
+      "text": " Have a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 59.44,
+      "end": 60.44,
+      "text": " Thank you.",
+      "type": "audio"
+    },
+    {
+      "start": 149.44,
+      "end": 156.44,
+      "text": " Yeah, you're nice.",
+      "type": "audio"
+    },
+    {
+      "start": 156.44,
+      "end": 160.44,
+      "text": " Two boxes.",
+      "type": "audio"
+    },
+    {
+      "start": 160.44,
+      "end": 161.44,
+      "text": " Yep.",
+      "type": "audio"
+    },
+    {
+      "start": 161.44,
+      "end": 162.44,
+      "text": " Two benches.",
+      "type": "audio"
+    },
+    {
+      "start": 162.44,
+      "end": 163.44,
+      "text": " Yes.",
+      "type": "audio"
+    },
+    {
+      "start": 163.44,
+      "end": 164.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 164.44,
+      "end": 165.44,
+      "text": " Shutter down.",
+      "type": "audio"
+    },
+    {
+      "start": 165.44,
+      "end": 166.44,
+      "text": " He's all yours, Mr. Thomas.",
+      "type": "audio"
+    },
+    {
+      "start": 166.44,
+      "end": 167.44,
+      "text": " Thank you, buddy.",
+      "type": "audio"
+    },
+    {
+      "start": 167.44,
+      "end": 171.44,
+      "text": " It smells like you fixed it.",
+      "type": "audio"
+    },
+    {
+      "start": 171.44,
+      "end": 172.44,
+      "text": " Good catch.",
+      "type": "audio"
+    },
+    {
+      "start": 172.44,
+      "end": 173.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 173.44,
+      "end": 174.44,
+      "text": " Drive safe.",
+      "type": "audio"
+    },
+    {
+      "start": 174.44,
+      "end": 175.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 175.44,
+      "end": 176.44,
+      "text": " Yeah.",
+      "type": "audio"
+    },
+    {
+      "start": 176.44,
+      "end": 177.44,
+      "text": " Good catch.",
+      "type": "audio"
+    },
+    {
+      "start": 177.44,
+      "end": 178.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 178.44,
+      "end": 179.44,
+      "text": " Drive safe.",
+      "type": "audio"
+    },
+    {
+      "start": 179.44,
+      "end": 180.44,
+      "text": " All right.",
+      "type": "audio"
+    },
+    {
+      "start": 180.44,
+      "end": 186.44,
+      "text": " Have a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 237.44,
+      "end": 239.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 239.44,
+      "end": 240.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 240.44,
+      "end": 241.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 266.44,
+      "end": 276.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 276.44,
+      "end": 285.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 285.44,
+      "end": 295.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 295.44,
+      "end": 302.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    },
+    {
+      "start": 302.44,
+      "end": 305.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 305.44,
+      "end": 315.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 335.44,
+      "end": 345.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 345.44,
+      "end": 354.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 354.44,
+      "end": 363.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 363.44,
+      "end": 373.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 373.44,
+      "end": 392.44,
+      "text": " Jesus.",
+      "type": "audio"
+    },
+    {
+      "start": 392.44,
+      "end": 402.44,
+      "text": " That's a good one.",
+      "type": "audio"
+    }
+  ],
+  "visual_segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "[Visual]: a man in a blue shirt looking at the camera",
+      "type": "visual"
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "[Visual]: a man standing in a room with a green glove",
+      "type": "visual"
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "[Visual]: a man is sitting on the ground next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "[Visual]: a man standing next to a woman on a bench",
+      "type": "visual"
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "[Visual]: a man in a blue shirt is working on a machine",
+      "type": "visual"
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": "[Visual]: a man standing in a warehouse with a box",
+      "type": "visual"
+    },
+    {
+      "start": 30.0,
+      "end": 35.0,
+      "text": "[Visual]: a man is working on a piece of metal",
+      "type": "visual"
+    },
+    {
+      "start": 35.0,
+      "end": 40.0,
+      "text": "[Visual]: a man is standing in a room with a man standing on the floor",
+      "type": "visual"
+    },
+    {
+      "start": 40.0,
+      "end": 45.0,
+      "text": "[Visual]: a man in a suit and tie is standing in a dark room",
+      "type": "visual"
+    },
+    {
+      "start": 45.0,
+      "end": 50.0,
+      "text": "[Visual]: a man in a green shirt is standing next to a black dog",
+      "type": "visual"
+    },
+    {
+      "start": 50.0,
+      "end": 55.0,
+      "text": "[Visual]: a man is standing in front of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "text": "[Visual]: two men walking down a hallway in a building",
+      "type": "visual"
+    },
+    {
+      "start": 60.0,
+      "end": 65.0,
+      "text": "[Visual]: a man walking down a hallway with a green bag",
+      "type": "visual"
+    },
+    {
+      "start": 65.0,
+      "end": 70.0,
+      "text": "[Visual]: a man in glasses standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 70.0,
+      "end": 75.0,
+      "text": "[Visual]: a man in glasses standing in a room",
+      "type": "visual"
+    },
+    {
+      "start": 75.0,
+      "end": 80.0,
+      "text": "[Visual]: a cat is walking on the floor in a room",
+      "type": "visual"
+    },
+    {
+      "start": 80.0,
+      "end": 85.0,
+      "text": "[Visual]: a man in glasses standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 85.0,
+      "end": 90.0,
+      "text": "[Visual]: a man wearing glasses and a blue shirt",
+      "type": "visual"
+    },
+    {
+      "start": 90.0,
+      "end": 95.0,
+      "text": "[Visual]: a man in a blue shirt is standing in a room",
+      "type": "visual"
+    },
+    {
+      "start": 95.0,
+      "end": 100.0,
+      "text": "[Visual]: a person walking on a sidewalk with a shoe",
+      "type": "visual"
+    },
+    {
+      "start": 100.0,
+      "end": 105.0,
+      "text": "[Visual]: a man is cutting a piece of a piece of paper",
+      "type": "visual"
+    },
+    {
+      "start": 105.0,
+      "end": 110.0,
+      "text": "[Visual]: a man with a blue shirt and a blue jacket",
+      "type": "visual"
+    },
+    {
+      "start": 110.0,
+      "end": 115.0,
+      "text": "[Visual]: a person is putting something on a bag",
+      "type": "visual"
+    },
+    {
+      "start": 115.0,
+      "end": 120.0,
+      "text": "[Visual]: a person is putting something on a bottle",
+      "type": "visual"
+    },
+    {
+      "start": 120.0,
+      "end": 125.0,
+      "text": "[Visual]: a man in a blue shirt is looking at a computer",
+      "type": "visual"
+    },
+    {
+      "start": 125.0,
+      "end": 130.0,
+      "text": "[Visual]: a man is using a drill to fix a piece of metal",
+      "type": "visual"
+    },
+    {
+      "start": 130.0,
+      "end": 135.0,
+      "text": "[Visual]: a man holding a cigarette in his hand",
+      "type": "visual"
+    },
+    {
+      "start": 135.0,
+      "end": 140.0,
+      "text": "[Visual]: a man is walking in the dirt near a fence",
+      "type": "visual"
+    },
+    {
+      "start": 140.0,
+      "end": 145.0,
+      "text": "[Visual]: a close up of a white wall with a black and white stripe",
+      "type": "visual"
+    },
+    {
+      "start": 145.0,
+      "end": 150.0,
+      "text": "[Visual]: a man in a factory with a machine",
+      "type": "visual"
+    },
+    {
+      "start": 150.0,
+      "end": 155.0,
+      "text": "[Visual]: a man is standing in a room with a guitar",
+      "type": "visual"
+    },
+    {
+      "start": 155.0,
+      "end": 160.0,
+      "text": "[Visual]: a man in a blue suit is walking down a hallway",
+      "type": "visual"
+    },
+    {
+      "start": 160.0,
+      "end": 165.0,
+      "text": "[Visual]: a man in a blue shirt standing in front of a window",
+      "type": "visual"
+    },
+    {
+      "start": 165.0,
+      "end": 170.0,
+      "text": "[Visual]: a man sitting on a bench in front of a building",
+      "type": "visual"
+    },
+    {
+      "start": 170.0,
+      "end": 175.0,
+      "text": "[Visual]: a man is fixing a truck door",
+      "type": "visual"
+    },
+    {
+      "start": 175.0,
+      "end": 180.0,
+      "text": "[Visual]: a man in a white shirt is walking through a building",
+      "type": "visual"
+    },
+    {
+      "start": 180.0,
+      "end": 185.0,
+      "text": "[Visual]: a man standing in a room with a wall",
+      "type": "visual"
+    },
+    {
+      "start": 185.0,
+      "end": 190.0,
+      "text": "[Visual]: a man is standing in front of a wall",
+      "type": "visual"
+    },
+    {
+      "start": 190.0,
+      "end": 195.0,
+      "text": "[Visual]: a man is standing in a room with a mirror",
+      "type": "visual"
+    },
+    {
+      "start": 195.0,
+      "end": 200.0,
+      "text": "[Visual]: a man is standing in a room with a mirror",
+      "type": "visual"
+    },
+    {
+      "start": 200.0,
+      "end": 205.0,
+      "text": "[Visual]: a black cat is laying on the floor",
+      "type": "visual"
+    },
+    {
+      "start": 205.0,
+      "end": 210.0,
+      "text": "[Visual]: a man in a suit is sitting under a table",
+      "type": "visual"
+    },
+    {
+      "start": 210.0,
+      "end": 215.0,
+      "text": "[Visual]: a truck with a large trailer behind it",
+      "type": "visual"
+    },
+    {
+      "start": 215.0,
+      "end": 220.0,
+      "text": "[Visual]: a man is standing in a room with a machine",
+      "type": "visual"
+    },
+    {
+      "start": 220.0,
+      "end": 225.0,
+      "text": "[Visual]: a truck is parked in front of a fence",
+      "type": "visual"
+    },
+    {
+      "start": 225.0,
+      "end": 230.0,
+      "text": "[Visual]: a man is standing in front of a television",
+      "type": "visual"
+    },
+    {
+      "start": 230.0,
+      "end": 235.0,
+      "text": "[Visual]: a man is standing in the back of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 235.0,
+      "end": 240.0,
+      "text": "[Visual]: a man is looking at a television screen",
+      "type": "visual"
+    },
+    {
+      "start": 240.0,
+      "end": 245.0,
+      "text": "[Visual]: a man is standing in front of a tv",
+      "type": "visual"
+    },
+    {
+      "start": 245.0,
+      "end": 250.0,
+      "text": "[Visual]: a man is standing in front of a television",
+      "type": "visual"
+    },
+    {
+      "start": 250.0,
+      "end": 255.0,
+      "text": "[Visual]: a man is looking at a television screen",
+      "type": "visual"
+    },
+    {
+      "start": 255.0,
+      "end": 260.0,
+      "text": "[Visual]: a man walking down a street next to a fence",
+      "type": "visual"
+    },
+    {
+      "start": 260.0,
+      "end": 265.0,
+      "text": "[Visual]: a man is standing in front of a fence",
+      "type": "visual"
+    },
+    {
+      "start": 265.0,
+      "end": 270.0,
+      "text": "[Visual]: a man is driving a car with a dog",
+      "type": "visual"
+    },
+    {
+      "start": 270.0,
+      "end": 275.0,
+      "text": "[Visual]: a man driving a car with a dog in the back",
+      "type": "visual"
+    },
+    {
+      "start": 275.0,
+      "end": 280.0,
+      "text": "[Visual]: a truck driving down a road next to a forest",
+      "type": "visual"
+    },
+    {
+      "start": 280.0,
+      "end": 285.0,
+      "text": "[Visual]: a white truck driving down a street next to a tree",
+      "type": "visual"
+    },
+    {
+      "start": 285.0,
+      "end": 290.0,
+      "text": "[Visual]: a car driving down a road with a view of the road",
+      "type": "visual"
+    },
+    {
+      "start": 290.0,
+      "end": 295.0,
+      "text": "[Visual]: a car driving down a road with a person in the back seat",
+      "type": "visual"
+    },
+    {
+      "start": 295.0,
+      "end": 300.0,
+      "text": "[Visual]: a car is driving down a road with its wheels",
+      "type": "visual"
+    },
+    {
+      "start": 300.0,
+      "end": 305.0,
+      "text": "[Visual]: a car is driving down a dirt road",
+      "type": "visual"
+    },
+    {
+      "start": 305.0,
+      "end": 310.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 310.0,
+      "end": 315.0,
+      "text": "[Visual]: a man walking next to a large truck",
+      "type": "visual"
+    },
+    {
+      "start": 315.0,
+      "end": 320.0,
+      "text": "[Visual]: a truck with a dog in the back",
+      "type": "visual"
+    },
+    {
+      "start": 320.0,
+      "end": 325.0,
+      "text": "[Visual]: a man standing next to a truck with a dog",
+      "type": "visual"
+    },
+    {
+      "start": 325.0,
+      "end": 330.0,
+      "text": "[Visual]: a man is walking next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 330.0,
+      "end": 335.0,
+      "text": "[Visual]: a black bear is walking in the dirt",
+      "type": "visual"
+    },
+    {
+      "start": 335.0,
+      "end": 340.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 340.0,
+      "end": 345.0,
+      "text": "[Visual]: a truck is parked on the side of the road",
+      "type": "visual"
+    },
+    {
+      "start": 345.0,
+      "end": 350.0,
+      "text": "[Visual]: a truck is parked on the side of a road",
+      "type": "visual"
+    },
+    {
+      "start": 350.0,
+      "end": 355.0,
+      "text": "[Visual]: a truck is parked in the middle of a field",
+      "type": "visual"
+    },
+    {
+      "start": 355.0,
+      "end": 360.0,
+      "text": "[Visual]: a truck is parked in the middle of a field",
+      "type": "visual"
+    },
+    {
+      "start": 360.0,
+      "end": 365.0,
+      "text": "[Visual]: a man is standing in front of a truck",
+      "type": "visual"
+    },
+    {
+      "start": 365.0,
+      "end": 370.0,
+      "text": "[Visual]: a man is standing next to a truck",
+      "type": "visual"
+    },
+    {
+      "start": 370.0,
+      "end": 375.0,
+      "text": "[Visual]: a white truck with red and white stripes",
+      "type": "visual"
+    },
+    {
+      "start": 375.0,
+      "end": 380.0,
+      "text": "[Visual]: a forest with trees and bushes in the fore",
+      "type": "visual"
+    },
+    {
+      "start": 380.0,
+      "end": 385.0,
+      "text": "[Visual]: a person in the woods with a gun",
+      "type": "visual"
+    },
+    {
+      "start": 385.0,
+      "end": 390.0,
+      "text": "[Visual]: a man is kneeling down in the woods",
+      "type": "visual"
+    },
+    {
+      "start": 390.0,
+      "end": 395.0,
+      "text": "[Visual]: watch now watch now",
+      "type": "visual"
+    },
+    {
+      "start": 395.0,
+      "end": 400.0,
+      "text": "[Visual]: a cartoon character in a room with a red curtain",
+      "type": "visual"
+    },
+    {
+      "start": 400.0,
+      "end": 405.0,
+      "text": "[Visual]: a cartoon character in a room with a red curtain",
+      "type": "visual"
+    },
+    {
+      "start": 405.0,
+      "end": 410.0,
+      "text": "[Visual]: a cartoon character in a room with a sign that says,'i like you '",
+      "type": "visual"
+    },
+    {
+      "start": 410.0,
+      "end": 415.0,
+      "text": "[Visual]: a cartoon character in a room with a sign that says,'i like to be '",
+      "type": "visual"
+    }
+  ]
+}
